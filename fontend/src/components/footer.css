@@ -1,0 +1,24 @@
+/* Footer.css */
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #f8f9fa;
+    padding: 1rem;
+    text-align: center;
+    z-index: 1000; /* Đảm bảo footer không bị ẩn bởi các phần tử khác */
+  }
+  
+  body {
+    margin: 0;
+    padding-bottom: 60px; /* Đảm bảo nội dung không bị che khuất bởi footer */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .container {
+    flex-grow: 1; /* Đảm bảo nội dung kéo dài chiếm hết chiều cao màn hình khi không có nhiều nội dung */
+  }
+  

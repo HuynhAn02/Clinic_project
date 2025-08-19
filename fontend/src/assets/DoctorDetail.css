@@ -1,0 +1,82 @@
+/* src/assets/DoctorDetail.css */
+
+/* Container chính cho layout */
+.doctor-detail-container {
+    display: flex;
+    justify-content: center;  /* Căn giữa các phần tử ngang */
+    padding: 20px;
+    flex-direction: column;  /* Đảm bảo tất cả nội dung xếp thành cột */
+    align-items: center;  /* Căn giữa theo chiều dọc */
+  }
+  
+  /* Tiêu đề */
+  h2 {
+    text-align: center;
+    margin-bottom: 30px;  /* Khoảng cách phía dưới */
+  }
+  
+  /* Phần chứa các thông tin bác sĩ và form */
+  .doctor-detail {
+    display: flex;
+    justify-content: space-between; /* Giữa các phần tử với khoảng cách đều */
+    gap: 20px; /* Khoảng cách giữa các phần */
+    width: 80%; /* Giới hạn chiều rộng của container tổng */
+    max-width: 1200px; /* Đảm bảo không quá rộng trên màn hình lớn */
+  }
+  
+  /* Phần thông tin bác sĩ bên trái */
+  .doctor-info {
+    flex: 1;  /* Phần này chiếm 50% chiều rộng */
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Phần form đặt lịch hẹn bên phải */
+  .appointment-form {
+    flex: 1;  /* Phần này chiếm 50% chiều rộng */
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Form input và button */
+  .form-group {
+    margin-bottom: 15px;
+  }
+  
+  .form-control {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  button.btn-primary {
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  
+  button.btn-primary:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .doctor-detail {
+      flex-direction: column;  /* Chuyển thành một cột trên màn hình nhỏ */
+    }
+  
+    .doctor-info, .appointment-form {
+      flex: none;  /* Không chiếm 50% nữa, thay vào đó chiếm 100% */
+      margin-bottom: 20px;
+    }
+  }
+  

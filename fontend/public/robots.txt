@@ -1,0 +1,9 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow:
+
+  "user_name": "dr.johnjohn4",
+  "password": "18f7bffe"
+
+  Account: tranvane9, Password: f6420176
+  nguyenvand10, Password: 21967838

@@ -1,0 +1,106 @@
+/* src/assets/About.css */
+
+/* Hero Section */
+.about-hero {
+    
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 100px 0;
+  }
+  
+  .about-title {
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: 20px;
+  }
+  
+  .about-subtitle {
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 30px;
+  }
+  
+  /* Section Title */
+  .section-title {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  /* Features Section */
+  .features-section {
+    background-color: #f9f9f9;
+    padding: 50px 0;
+  }
+  
+  .features {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+  }
+  
+  .feature-item {
+    width: 30%;
+  }
+  
+  .feature-item h3 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .feature-item p {
+    color: #666;
+  }
+  
+  /* Team Section */
+  .team-section {
+    padding: 50px 0;
+    background-color: #f1f1f1;
+  }
+  
+  .team {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+  }
+  
+  .team-member {
+    width: 30%;
+  }
+  
+  .team-member img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+  }
+  
+  .team-member h3 {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    color: #333;
+  }
+  
+  .team-member p {
+    color: #666;
+  }
+  
+  /* Contact Section */
+  .contact-section {
+    background-color: #fff;
+    padding: 50px 0;
+  }
+  
+  .contact-section ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .contact-section li {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  

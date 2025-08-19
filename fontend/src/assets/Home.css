@@ -1,0 +1,136 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Hero Section */
+  .hero-section {
+   
+    padding: 80px 0;
+  
+    text-align: center;
+  }
+  
+  .hero-title {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: black; 
+  }
+  
+  .hero-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    color: black; 
+  }
+  
+  .hero-section .btn {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+  }
+  .hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; /* Nếu bạn muốn có góc bo tròn */
+    margin-top: 10px;
+  }
+  
+  /* Services Section */
+  .services-section {
+    background-color: #f9f9f9;
+    padding: 60px 0;
+    text-align: center;
+  }
+  
+  .services-section .section-title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  }
+  
+  .services {
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .service-item {
+    width: 30%;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  
+  .service-item h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+  
+  /* Doctors Section */
+  .doctors-section {
+    padding: 60px 0;
+    background-color: #f1f1f1;
+    text-align: center;
+  }
+  
+  .doctors-section .section-title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  }
+  
+  .doctors {
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .doctor-item {
+    width: 30%;
+  }
+  
+  .doctor-item img {
+    width: 100%;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+  
+  .doctor-item h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+  
+  .doctor-item p {
+    font-size: 1.2rem;
+    color: #555;
+  }
+  
+  /* Contact Section */
+  .contact-section {
+    padding: 60px 0;
+    text-align: center;
+    background-color: #fff;
+  }
+  
+  .contact-section ul {
+    list-style-type: none;
+    font-size: 1.2rem;
+  }
+  
+  .contact-section ul li {
+    margin-bottom: 10px;
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+  }
+  
